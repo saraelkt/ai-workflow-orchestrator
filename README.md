@@ -5,6 +5,7 @@ Un système avancé d'orchestration de workflows ML avec agents intelligents, Au
 ## 🚀 Fonctionnalités
 
 ### Core Features
+
 - **Ingestion de données** - Chargement et validation automatiques
 - **Nettoyage intelligent** - Prétraitement adaptatif
 - **Analyse profonde** - Profiling, tendances, corrélations
@@ -15,6 +16,7 @@ Un système avancé d'orchestration de workflows ML avec agents intelligents, Au
 - **Dashboard KPI** - Métriques temps réel
 
 ### 🆕 Nouvelles Fonctionnalités
+
 - **AutoML** - Test automatique de plusieurs modèles (RandomForest, GradientBoosting)
 - **Explainability** - Interprétation SHAP des prédictions
 - **Recommandations** - Suggestions automatiques basées sur l'analyse
@@ -103,6 +105,7 @@ python api_server.py
 ```
 
 **Endpoints disponibles:**
+
 - `GET /` - Informations API
 - `GET /health` - Status du serveur
 - `GET /model/info` - Infos sur le modèle chargé
@@ -226,6 +229,7 @@ workflow.add_edge("analyze", "custom")
 ## 📈 Métriques & KPIs
 
 Le dashboard affiche:
+
 - **R² Score** - Performance du modèle
 - **Complétude** - % de données valides
 - **Anomalies** - Nombre et ratio
@@ -235,6 +239,7 @@ Le dashboard affiche:
 ## 🔍 Explainability
 
 SHAP (SHapley Additive exPlanations) permet de comprendre:
+
 - Importance des features
 - Impact de chaque variable sur les prédictions
 - Interactions entre features
@@ -243,6 +248,7 @@ SHAP (SHapley Additive exPlanations) permet de comprendre:
 ## 🎨 Visualisations
 
 Générées automatiquement:
+
 1. **Distributions** - Histogrammes des variables numériques
 2. **Catégories** - Bar charts des variables catégorielles
 3. **Corrélations** - Heatmap des corrélations
@@ -253,11 +259,13 @@ Générées automatiquement:
 ## 🚨 Monitoring & Alertes
 
 Système d'alertes automatique:
+
 - **CRITICAL** - Intervention immédiate requise
 - **WARNING** - Surveillance accrue recommandée
 - **INFO** - Informations générales
 
 Déclencheurs:
+
 - Anomalies > 10% (CRITICAL)
 - R² CV < 0.5 (CRITICAL)
 - Valeurs manquantes > 10% (WARNING)
@@ -266,6 +274,7 @@ Déclencheurs:
 ## 📦 Model Versioning
 
 Chaque modèle entraîné est versionné avec:
+
 - **ID unique** - Hash des paramètres
 - **Métadonnées** - Dataset, features, hyperparamètres
 - **Performances** - R², RMSE, scores CV
@@ -313,6 +322,7 @@ MIT License - voir le fichier [LICENSE](LICENSE)
 ## 📞 Support
 
 Pour toute question:
+
 - Email: support@votre-domaine.com
 - Issues: https://github.com/votre-repo/ai-workflow-orchestrator/issues
 - Discussions: https://github.com/votre-repo/ai-workflow-orchestrator/discussions
