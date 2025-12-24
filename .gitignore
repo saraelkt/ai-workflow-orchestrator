@@ -1,0 +1,30 @@
+# Environment variables (ne jamais commiter les clés API)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv1/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb.backup
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.csv
+*.pkl
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
