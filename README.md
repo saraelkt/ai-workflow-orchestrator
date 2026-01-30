@@ -302,27 +302,3 @@ Les contributions sont les bienvenues!
 3. Commit (`git commit -m 'Ajout fonctionnalité'`)
 4. Push (`git push origin feature/amelioration`)
 5. Ouvrir une Pull Request
-
-## 📝 License
-
-MIT License - voir le fichier [LICENSE](LICENSE)
-
-## 👥 Auteurs
-
-- Votre Nom - [@votre_handle](https://twitter.com/votre_handle)
-
-## 🙏 Remerciements
-
-- LangGraph pour l'orchestration
-- Plotly pour les visualisations
-- SHAP pour l'explainability
-- FastAPI pour l'API
-- scikit-learn pour le ML
-
-## 📞 Support
-
-Pour toute question:
-
-- Email: support@votre-domaine.com
-- Issues: https://github.com/votre-repo/ai-workflow-orchestrator/issues
-- Discussions: https://github.com/votre-repo/ai-workflow-orchestrator/discussions
